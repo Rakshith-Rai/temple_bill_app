@@ -131,7 +131,7 @@ class _HomeScreenState extends State<HomeScreen> {
           if (state is BillGenerated) {
             final filePath = state.filePath;
             final billNo = state.billNumber;
-            final whatsappMsg = '🙏 Sri Durga Parameshwari Temple 🙏\nYour seva bill is attached.\nThank you for your seva!';
+            const whatsappMsg = ' Sri Durga Parameshwari Temple \nYour seva bill is attached.\nThank you for your seva!';
             final smsMsg = 'Your seva bill from Sri Durga Parameshwari Temple is generated.\nAmount: ₹${_amountController.text}\nDownload your receipt from WhatsApp or contact temple office.';
 
             showDialog(

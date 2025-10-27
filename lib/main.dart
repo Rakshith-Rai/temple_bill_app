@@ -41,12 +41,12 @@ class MyBootstrapApp extends StatelessWidget {
           }
 
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return Scaffold(
+            return const Scaffold(
               backgroundColor: Colors.white,
               body: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
-                  children: const [
+                  children: [
                     CircularProgressIndicator(
                       color: Colors.deepPurple,
                     ),
@@ -105,7 +105,7 @@ class MyApp extends StatelessWidget {
         create: (_) => BillBloc(repository: repository, pdfService: pdfService),
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
-          title: 'TempleBill',
+          title: 'Temple Bill',
           theme: ThemeData(
             primarySwatch: Colors.deepPurple,
             useMaterial3: true,

@@ -25,7 +25,7 @@ class PdfService {
                   pw.Text('SRI DURGA PARAMESHWARI TEMPLE',
                       style: pw.TextStyle(fontSize: 18, fontWeight: pw.FontWeight.bold)),
                   pw.SizedBox(height: 6),
-                  pw.Text('(TempleBill – Seva Receipt)', style: pw.TextStyle(fontSize: 12)),
+                  pw.Text('(TempleBill Seva Receipt)', style: pw.TextStyle(fontSize: 12)),
                 ],
               ),
               pw.SizedBox(height: 20),
